@@ -10,7 +10,7 @@ public:
             count[ch-'a']--;
         }
 
-        bool allzeros = all_of(begin(count), end(count), [](int element){
+        bool allzeros = all_of(count.begin(), count.end(), [](int element){
             return element == 0;
         });
         return allzeros;
