@@ -11,7 +11,7 @@ public:
         int i = 0;
 
         while(ss >> word){
-
+            
             if(i >= pattern.size()){
                 return false;
             }
@@ -29,7 +29,6 @@ public:
 
             i++;
         }
-
         return i == pattern.size();
     }
 };
