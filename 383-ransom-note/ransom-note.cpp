@@ -1,9 +1,11 @@
 class Solution {
 public:
     bool canConstruct(string ransomNote, string magazine) {
-        int freq[26] = {0};
+        int n = ransomNote.size();
         
-        for(char&ch :ransomNote){
+        int freq[26] = {0};
+
+        for(char&ch: ransomNote){
             freq[ch-'a']++;
         }
 
@@ -17,10 +19,5 @@ public:
             }
         }
         return true;
-        // bool allzeros = all_of(begin(freq), end(freq),[] (int element){
-        //     return element <= 0;
-        // });
-        // return allzeros;
-        
     }
 };
