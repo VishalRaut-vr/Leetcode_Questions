@@ -17,8 +17,10 @@ public:
             while(times--){
                 ans += sym[i];
             }
+
             num = num % val[i];
         }
+
         return ans;
     }
 };
