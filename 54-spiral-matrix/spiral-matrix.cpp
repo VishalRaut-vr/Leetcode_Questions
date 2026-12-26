@@ -34,8 +34,7 @@ public:
 
             srow++; erow--;
             scol++; ecol--;
-        }   
+        }
         return ans;
-
     }
 };
