@@ -2,7 +2,7 @@ class Solution {
 public:
     bool canConstruct(string ransomNote, string magazine) {
         int n = ransomNote.size();
-        
+
         int freq[26] = {0};
 
         for(char&ch: ransomNote){
