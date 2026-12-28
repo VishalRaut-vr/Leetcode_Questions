@@ -1,34 +1,33 @@
 class Solution {
 public:
-    void nextPermutation(vector<int>& A) {
-        int n = A.size();
-
+    void nextPermutation(vector<int>& nums) {
+        int n = nums.size();
         int pivot = -1;
-        
+
         for(int i=n-2; i>=0; i--){
-            if(A[i] < A[i+1]){
+            if(nums[i] < nums[i+1]){
                 pivot = i;
                 break;
             }
         }
 
         if(pivot == -1){
-            reverse(A.begin(), A.end());
-            return ;
+            reverse(nums.begin(), nums.end());
+            return;
         }
 
-        for(int i=n-1; i>pivot; i--){
-            if(A[i] > A[pivot]){
-                swap(A[i], A[pivot]);
+        for(int i=n-1; i>=pivot; i--){
+            if(nums[i] > nums[pivot]){
+                swap(nums[i], nums[pivot]);
                 break;
             }
         }
 
-        int i = pivot+1;
-        int j = n-1;
+        int i = pivot + 1;
+        int j = n - 1;
 
-       while(i <= j){
-            swap(A[i++], A[j--]);
-       }
+        while(i <= j){
+            swap(nums[i++], nums[j--]);
+        }
     }
 };
