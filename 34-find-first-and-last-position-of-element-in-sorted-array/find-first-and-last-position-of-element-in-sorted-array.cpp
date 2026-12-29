@@ -1,7 +1,7 @@
 class Solution {
 public:
 
-    int firstpos(vector<int>& nums, int target){
+    int firstpos(vector<int>& nums, int target) {
         int left = 0;
         int right = nums.size()-1;
         int ans = -1;
@@ -13,8 +13,7 @@ public:
                 ans = mid;
                 right = mid-1;
             }else if(nums[mid] < target){
-                left = mid+1;
-
+                left = mid + 1;
             }else{
                 right = mid-1;
             }
@@ -22,7 +21,7 @@ public:
         return ans;
     }
 
-    int lastpos(vector<int>& nums, int target){
+    int lastpos(vector<int>& nums, int target) {
         int left = 0;
         int right = nums.size()-1;
         int ans = -1;
@@ -44,6 +43,7 @@ public:
 
     vector<int> searchRange(vector<int>& nums, int target) {
         int first = firstpos(nums, target);
+
         int last = lastpos(nums, target);
 
         return {first, last};
